@@ -1,0 +1,7 @@
+{
+    "host": "smtp.gmail.com",
+    "port": 587,
+    "user": "your_email@gmail.com",
+    "pass": "your_password",
+    "recipient": "recipient_email@gmail.com"
+}
